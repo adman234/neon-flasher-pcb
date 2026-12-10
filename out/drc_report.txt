@@ -1,0 +1,26 @@
+Minimum copper gap between nets: 4.00 mm (rule 4.0 mm)
+Tightest gaps between non-GND nets (the pour always sits exactly at the rule):
+      HV - N6     4.15 mm
+      L4 - N4     4.32 mm
+      L1 - N1     4.32 mm
+      L5 - N5     4.32 mm
+      L6 - N6     4.32 mm
+      L2 - N2     4.32 mm
+      L3 - N3     4.32 mm
+      L7 - N7     4.32 mm
+GND pour: 1 piece(s), 0 floating piece(s) removed
+Text: 41 labels, nearest pad 1.03 mm, nearest non-GND copper 5.03 mm
+NOTE: label +100V IN is not the closest label to its part
+NOTE: label GND is not the closest label to its part
+NOTE: label RT1 is not the closest label to its part
+NOTE: label RT2 is not the closest label to its part
+NOTE: label RT3 is not the closest label to its part
+NOTE: label RT4 is not the closest label to its part
+NOTE: label RT5 is not the closest label to its part
+NOTE: label RT6 is not the closest label to its part
+NOTE: label RT7 is not the closest label to its part
+NOTE: label RT8 is not the closest label to its part
+NOTE: label RB2 uses the small size (1.2 mm)
+NOTE: label RB4 is not the closest label to its part
+NOTE: label RB5 is not the closest label to its part
+NOTE: label RB8 uses the small size (1.2 mm)
